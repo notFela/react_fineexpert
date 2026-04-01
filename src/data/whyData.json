@@ -1,0 +1,46 @@
+{
+    "features": [
+        {
+            "id": 1,
+            "text": "Certified Public Accountants"
+        },
+        {
+            "id": 2,
+            "text": "24/7 Online Portal Access"
+        },
+        {
+            "id": 3,
+            "text": "Dedicated Account Manager"
+        },
+        {
+            "id": 4,
+            "text": "Transparent Flat-Fee Pricing"
+        }
+    ],
+    "stats": [
+        {
+            "id": 1,
+            "value": "15+",
+            "label": "Years Experience",
+            "color": "text-blue-400"
+        },
+        {
+            "id": 2,
+            "value": "$2M+",
+            "label": "Taxes Saved",
+            "color": "text-green-400"
+        },
+        {
+            "id": 3,
+            "value": "500+",
+            "label": "Clients Served",
+            "color": "text-purple-400"
+        },
+        {
+            "id": 4,
+            "value": "100%",
+            "label": "Commitment",
+            "color": "text-orange-400"
+        }
+    ]
+}

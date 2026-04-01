@@ -1,0 +1,36 @@
+{
+    "info": [
+        {
+            "id": 1,
+            "icon": "Phone",
+            "label": "Phone",
+            "lines": [
+                "+1 (555) 123-4567"
+            ]
+        },
+        {
+            "id": 2,
+            "icon": "Mail",
+            "label": "Email",
+            "lines": [
+                "contact@finexpert.com"
+            ]
+        },
+        {
+            "id": 3,
+            "icon": "MapPin",
+            "label": "Office",
+            "lines": [
+                "100 Financial District, Suite 400",
+                "New York, NY 10005"
+            ]
+        }
+    ],
+    "services": [
+        "Tax Preparation",
+        "Financial Analysis",
+        "Audit Defense",
+        "Bookkeeping",
+        "CFO Services"
+    ]
+}
